@@ -1,0 +1,11 @@
+PASS engine startup and input interface
+PASS validation feedback
+PASS mixed result, clickable claim tree and source-backed explanation
+PASS graph zoom controls
+PASS verification links
+PASS history operations (storage shim)
+PASS live statistical inference and term contributions
+PASS actual benchmark model card
+PASS theme toggle
+PASS mobile viewport width
+PASS no JavaScript page exceptions

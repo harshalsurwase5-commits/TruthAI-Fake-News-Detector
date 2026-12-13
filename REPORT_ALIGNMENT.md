@@ -1,0 +1,7 @@
+# How to describe this implementation in the existing report
+
+The supplied report (Chapter 3 and Chapter 4) specifies text validation, preprocessing, TF-IDF / classifier, optional source context, grounded explanation, and a result page. This project implements those core modules with a new interface and a trained baseline. The optional BERT architecture is not implemented. The older report describes a separate Render deployment; this replacement local implementation has not been deployed to that URL. Do not reuse the old URL as evidence of this new code running online.
+
+Update Chapter 4 to describe HTML/CSS/JavaScript, the shared Python analysis engine, the Flask adapter, and the tested standard-library HTTP server. Describe LIAR as the actual training dataset and six NASA examples as the independent exact-match reference library. Add the interactive claim investigation tree as the key visual feature. In Chapter 5, report the actual measured metrics in MODEL_CARD.md, the 68 automated tests in test-run.txt, and the verification limitations. Screenshots in docs/screenshots are actual Chromium harness outputs. The GPT explanation is optional and mocked in tests; no live call is claimed. No full RAG or multi-agent functionality is claimed.
+
+The uploaded log book is a suggested weekly guide. Record actual work and dates only; do not backdate work or invent guide feedback. Use the included test logs and metrics as current implementation evidence.

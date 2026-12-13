@@ -1,0 +1,89 @@
+test_alias (test_analysis.EvidenceTests.test_alias) ... ok
+test_case (test_analysis.EvidenceTests.test_case) ... ok
+test_jupiter (test_analysis.EvidenceTests.test_jupiter) ... ok
+test_jupiter_false (test_analysis.EvidenceTests.test_jupiter_false) ... ok
+test_mixed (test_analysis.EvidenceTests.test_mixed) ... ok
+test_moon (test_analysis.EvidenceTests.test_moon) ... ok
+test_moon_false (test_analysis.EvidenceTests.test_moon_false) ... ok
+test_negation (test_analysis.EvidenceTests.test_negation) ... ok
+test_not_fact_check (test_analysis.EvidenceTests.test_not_fact_check) ... ok
+test_planets_contradict (test_analysis.EvidenceTests.test_planets_contradict) ... ok
+test_planets_support (test_analysis.EvidenceTests.test_planets_support) ... ok
+test_question (test_analysis.EvidenceTests.test_question) ... ok
+test_quote (test_analysis.EvidenceTests.test_quote) ... ok
+test_short_sentences (test_analysis.EvidenceTests.test_short_sentences) ... ok
+test_truncation (test_analysis.EvidenceTests.test_truncation) ... ok
+test_unknown (test_analysis.EvidenceTests.test_unknown) ... ok
+test_unverified_no_fabricated_url (test_analysis.EvidenceTests.test_unverified_no_fabricated_url) ... ok
+test_empty (test_analysis.InputTests.test_empty) ... ok
+test_invalid_object (test_analysis.InputTests.test_invalid_object) ... ok
+test_length (test_analysis.InputTests.test_length) ... ok
+test_no_text (test_analysis.InputTests.test_no_text) ... ok
+test_non_english (test_analysis.InputTests.test_non_english) ... ok
+test_non_string (test_analysis.InputTests.test_non_string) ... ok
+test_null (test_analysis.InputTests.test_null) ... ok
+test_short (test_analysis.InputTests.test_short) ... ok
+test_symbols (test_analysis.InputTests.test_symbols) ... ok
+test_unicode_normalization (test_analysis.InputTests.test_unicode_normalization) ... ok
+test_unsupported_url (test_analysis.InputTests.test_unsupported_url) ... ok
+test_url_context (test_analysis.InputTests.test_url_context) ... ok
+test_url_no_ssrf (test_analysis.InputTests.test_url_no_ssrf) ... ok
+test_abstention (test_analysis.ModelTests.test_abstention) ... ok
+test_benchmark_counts (test_analysis.ModelTests.test_benchmark_counts) ... ok
+test_cues_no_effect (test_analysis.ModelTests.test_cues_no_effect) ... ok
+test_deterministic (test_analysis.ModelTests.test_deterministic) ... ok
+test_high_signal (test_analysis.ModelTests.test_high_signal) ... ok
+test_low_signal (test_analysis.ModelTests.test_low_signal) ... ok
+test_metrics_confusion (test_analysis.ModelTests.test_metrics_confusion) ... ok
+test_model_actual_prediction (test_analysis.ModelTests.test_model_actual_prediction) ... ok
+test_one_feature (test_analysis.ModelTests.test_one_feature) ... ok
+test_probability_bounds (test_analysis.ModelTests.test_probability_bounds) ... ok
+test_tokenization (test_analysis.ModelTests.test_tokenization) ... ok
+test_unknown_words (test_analysis.ModelTests.test_unknown_words) ... ok
+test_vocab (test_analysis.ModelTests.test_vocab) ... ok
+test_weight_directions (test_analysis.ModelTests.test_weight_directions) ... ok
+test_html_as_data (test_analysis.WorkflowTests.test_html_as_data) ... ok
+test_injection (test_analysis.WorkflowTests.test_injection) ... ok
+test_live_error_fallback (test_analysis.WorkflowTests.test_live_error_fallback) ... ok
+test_live_invalid_citation (test_analysis.WorkflowTests.test_live_invalid_citation) ... ok
+test_live_mock_summary_only (test_analysis.WorkflowTests.test_live_mock_summary_only) ... ok
+test_live_no_key (test_analysis.WorkflowTests.test_live_no_key) ... ok
+test_live_opt_in_only (test_analysis.WorkflowTests.test_live_opt_in_only) ... ok
+test_repeated (test_analysis.WorkflowTests.test_repeated) ... ok
+test_analyze (test_http.HTTPTests.test_analyze) ... [TruthAI] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_article (test_http.HTTPTests.test_article) ... [TruthAI] "POST /api/analyze HTTP/1.1" 200 -
+ok
+test_bad_json (test_http.HTTPTests.test_bad_json) ... [TruthAI] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_content_type (test_http.HTTPTests.test_content_type) ... [TruthAI] "POST /api/analyze HTTP/1.1" 415 -
+ok
+test_css (test_http.HTTPTests.test_css) ... [TruthAI] "GET /style.css HTTP/1.1" 200 -
+ok
+test_empty (test_http.HTTPTests.test_empty) ... [TruthAI] "POST /api/analyze HTTP/1.1" 400 -
+ok
+test_health (test_http.HTTPTests.test_health) ... [TruthAI] "GET /api/health HTTP/1.1" 200 -
+ok
+test_home (test_http.HTTPTests.test_home) ... [TruthAI] "GET / HTTP/1.1" 200 -
+ok
+test_js (test_http.HTTPTests.test_js) ... [TruthAI] "GET /app.js HTTP/1.1" 200 -
+ok
+test_logo (test_http.HTTPTests.test_logo) ... [TruthAI] "GET /favicon.svg HTTP/1.1" 200 -
+ok
+test_max_request (test_http.HTTPTests.test_max_request) ... [TruthAI] "POST /api/analyze HTTP/1.1" 413 -
+ok
+test_model (test_http.HTTPTests.test_model) ... [TruthAI] "GET /api/model HTTP/1.1" 200 -
+ok
+test_no_file_access (test_http.HTTPTests.test_no_file_access) ... [TruthAI] "GET /data/model.json HTTP/1.1" 404 -
+ok
+test_no_path_traversal (test_http.HTTPTests.test_no_path_traversal) ... [TruthAI] "GET /../backend/model.py HTTP/1.1" 404 -
+ok
+test_security_headers (test_http.HTTPTests.test_security_headers) ... [TruthAI] "GET / HTTP/1.1" 200 -
+ok
+test_unknown_post (test_http.HTTPTests.test_unknown_post) ... [TruthAI] "POST /api/nope HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 68 tests in 0.540s
+
+OK
